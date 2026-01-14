@@ -1,0 +1,40 @@
+# Data (don't commit course materials - copyright)
+data/raw/
+data/images/
+data/parsed/
+data/output/
+
+# Keep directory structure
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/images/.gitkeep
+!data/parsed/.gitkeep
+!data/output/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/
+
+# Logs
+*.log
